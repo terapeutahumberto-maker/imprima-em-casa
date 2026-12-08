@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pagamento confirmado · Joelhos Fortes 60+</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12324a">
+<link rel="icon" href="../img/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../tema.css">
+<style>
+.ok{margin:18px 0 0;padding:20px;border-radius:16px;background:#e8f3ee;border:2px solid #2e7d64;color:#12324a}
+.ok h1{font-size:24px;margin:0 0 6px}
+.passos{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.passos li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;padding:14px;border:2px solid var(--linha);border-radius:14px}
+.passos b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--noite,#12324a);color:#fff;font-size:18px}
+.clube{margin:30px -18px 0;padding:28px 18px 30px;background:var(--noite,#12324a);color:#fff;border-radius:22px}
+.clube h2{font-size:24px;margin:0 0 8px;font-family:Lexend,sans-serif}
+.clube p{color:#c9d8e3;margin:0 0 14px;font-size:17px}
+.clube ul{margin:0 0 18px;padding-left:22px;font-size:17px}
+.clube li{margin-bottom:8px}
+.clube .preco{color:#f2b03d;font-size:34px;font-weight:800;font-family:Lexend,sans-serif}
+.clube small{display:block;color:#c9d8e3;margin:6px 0 0}
+.clube .cta{margin-top:18px}
+.nao{display:block;text-align:center;margin-top:16px;color:#c9d8e3;font-size:16px}
+.sec{display:block;margin-top:14px;padding:14px;text-align:center;border:2px solid var(--linha);border-radius:99px;font-weight:700;color:var(--noite,#12324a);text-decoration:none;font-size:17px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="topo" style="grid-template-columns:1fr"><span class="logo"><img src="../img/marca.svg" alt=""><span>Joelhos Fortes <i>60+</i></span></span></div>
+  <div class="tela" style="animation:none">
+    <div class="ok">
+      <h1>Pagamento confirmado. Bem-vindo(a)!</h1>
+      <p style="margin:0">Em alguns minutos chega no seu e-mail o acesso à área de aulas. No Pix costuma chegar na hora; no cartão pode levar um pouco mais.</p>
+    </div>
+
+    <ol class="passos">
+      <li><b>1</b><div><strong>Abra o e-mail</strong><br>Procure por "Naut" ou "Joelhos Fortes". Se não achar, olhe a caixa de spam ou promoções.</div></li>
+      <li><b>2</b><div><strong>Assista ao vídeo de boas-vindas</strong><br>São 50 segundos. O professor explica como o programa funciona.</div></li>
+      <li><b>3</b><div><strong>Separe a cadeira e comece a Aula 1</strong><br>Cadeira firme encostada na parede, um apoio por perto, 10 minutinhos.</div></li>
+    </ol>
+
+    <a class="sec" href="https://membros.navenaut.com/joelhos-fortes-60">Ir para a área de aulas</a>
+
+    <section class="clube" id="clube">
+      <h2>E depois dos 15 dias?</h2>
+      <p>Quem para, perde o que ganhou. O Clube Joelhos Fortes é a continuação do programa, para você seguir firme sem precisar pensar no que fazer.</p>
+      <ul>
+        <li><strong>1 aula nova guiada toda semana</strong>, no mesmo estilo, subindo de nível aos poucos</li>
+        <li><strong>1 áudio curto por semana</strong> para os dias sem ânimo</li>
+        <li><strong>Desafio do mês</strong> com registro de evolução</li>
+        <li><strong>Grupo no WhatsApp</strong> para tirar dúvidas com o professor</li>
+      </ul>
+      <div class="preco">R$ 29,90<span style="font-size:17px;font-weight:600;color:#c9d8e3"> por mês</span></div>
+      <small>Cancele quando quiser, direto na sua conta. Sem fidelidade. As aulas do Clube começam a ser liberadas depois que você terminar os 15 dias.</small>
+      <a class="cta" id="btn-clube" href="https://pay.navenaut.com/7SY2G6" style="text-align:center;text-decoration:none">Quero entrar no Clube</a>
+      <a class="nao" href="https://membros.navenaut.com/joelhos-fortes-60">Agora não. Quero começar as aulas.</a>
+    </section>
+
+    <footer>
+      <span class="logo rodape"><img src="../img/marca.svg" alt=""><span>Joelhos Fortes <i>60+</i></span></span><br>
+      Dúvidas? Responda o e-mail da compra ou chame no WhatsApp (73) 99942-6375.<br>
+      <a href="../termos.html">Termos</a> · <a href="../privacidade.html">Privacidade</a> · <a href="../reembolso.html">Reembolso</a>
+    </footer>
+  </div>
+</div>
+<script>
+// Pixel: só PageView. A compra é enviada pela integração da Naut (evita contar duas vezes).
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1550917000427281');fbq('track','PageView');
+</script>
+</body>
+</html>
