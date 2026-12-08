@@ -1,0 +1,351 @@
+1
+00:00:00,000 --> 00:00:02,527
+Olá!
+
+2
+00:00:02,577 --> 00:00:05,103
+Aula 5, dia de força.
+
+3
+00:00:05,153 --> 00:00:07,680
+Hoje os seis exercícios voltam, e alguns passam para em pé, com as mãos no encosto.
+
+4
+00:00:07,730 --> 00:00:10,257
+Confira: cadeira firme na parede, tênis fechado, chão livre, água por perto.
+
+5
+00:00:10,307 --> 00:00:12,833
+Se sentir dor forte, tontura ou falta de ar, pare e sente.
+
+6
+00:00:12,883 --> 00:00:15,410
+Vamos lá.
+
+7
+00:00:30,000 --> 00:00:31,458
+Vamos acordar o corpo.
+
+8
+00:00:31,508 --> 00:00:32,966
+Sentado, costas no encosto.
+
+9
+00:00:33,016 --> 00:00:34,474
+Levante um joelho, depois o outro, como se marchasse.
+
+10
+00:00:34,524 --> 00:00:35,982
+Sem pressa.
+
+11
+00:00:36,032 --> 00:00:37,490
+Respire normal.
+
+12
+00:01:00,000 --> 00:01:02,203
+Agora o tornozelo.
+
+13
+00:01:02,253 --> 00:01:04,457
+Puxe a ponta do pé para cima… e aponte para baixo.
+
+14
+00:01:04,507 --> 00:01:06,710
+Dez vezes em cada pé.
+
+15
+00:01:30,000 --> 00:01:32,030
+Olhe para frente.
+
+16
+00:01:32,080 --> 00:01:34,110
+Vire a cabeça devagar para a direita… volte ao centro… agora para a esquerda.
+
+17
+00:01:34,160 --> 00:01:36,190
+Bem lento.
+
+18
+00:01:36,240 --> 00:01:38,270
+Se der tontura, pare.
+
+19
+00:02:00,000 --> 00:02:01,310
+Mãos na cintura.
+
+20
+00:02:01,360 --> 00:02:02,670
+Gire o tronco para a direita, quadril parado.
+
+21
+00:02:02,720 --> 00:02:04,030
+Volte.
+
+22
+00:02:04,080 --> 00:02:05,390
+Agora para a esquerda.
+
+23
+00:02:05,440 --> 00:02:06,750
+Isso.
+
+24
+00:02:30,000 --> 00:02:32,130
+Esticar o joelho, sentado.
+
+25
+00:02:32,180 --> 00:02:34,310
+Estica, segura dois segundos, desce devagar.
+
+26
+00:02:45,000 --> 00:02:46,560
+Direita.
+
+27
+00:02:46,610 --> 00:02:48,170
+Estica… segura… desce.
+
+28
+00:03:15,000 --> 00:03:17,003
+Esquerda.
+
+29
+00:03:17,053 --> 00:03:19,057
+Estica… segura… desce.
+
+30
+00:03:19,107 --> 00:03:21,110
+Isso.
+
+31
+00:03:45,000 --> 00:03:48,110
+Solte as pernas.
+
+32
+00:04:00,000 --> 00:04:02,374
+Sentar e levantar, agora com uma mão só.
+
+33
+00:04:02,424 --> 00:04:04,798
+Pés perto da cadeira, nariz por cima dos joelhos, uma mão empurra o assento, a outra vai para frente.
+
+34
+00:04:04,848 --> 00:04:07,222
+Sobe.
+
+35
+00:04:07,272 --> 00:04:09,646
+Desce devagar.
+
+36
+00:04:09,696 --> 00:04:12,070
+Se precisar, use as duas mãos.
+
+37
+00:04:20,000 --> 00:04:21,377
+Nariz para frente… e sobe.
+
+38
+00:04:21,427 --> 00:04:22,803
+Desce controlando.
+
+39
+00:04:22,853 --> 00:04:24,230
+De novo.
+
+40
+00:05:20,000 --> 00:05:20,950
+Descanse.
+
+41
+00:05:21,000 --> 00:05:21,950
+Respire fundo.
+
+42
+00:05:40,000 --> 00:05:42,230
+Agora vamos ficar em pé.
+
+43
+00:05:42,280 --> 00:05:44,510
+Levante devagar, do jeito que treinamos.
+
+44
+00:05:44,560 --> 00:05:46,790
+Vire-se e segure o encosto da cadeira com as duas mãos.
+
+45
+00:05:46,840 --> 00:05:49,070
+Se sentir tontura, sente de novo e espere passar.
+
+46
+00:06:05,000 --> 00:06:07,110
+Ponta dos pés em pé.
+
+47
+00:06:07,160 --> 00:06:09,270
+Duas mãos no encosto.
+
+48
+00:06:09,320 --> 00:06:11,430
+Sobe os calcanhares… e desce devagar.
+
+49
+00:06:11,480 --> 00:06:13,590
+Dez vezes.
+
+50
+00:06:40,000 --> 00:06:42,740
+Dobrar o joelho para trás.
+
+51
+00:06:42,790 --> 00:06:45,530
+De frente para a cadeira, leve o calcanhar em direção ao bumbum e desça devagar.
+
+52
+00:06:55,000 --> 00:06:56,190
+Direita.
+
+53
+00:06:56,240 --> 00:06:57,430
+Sobe o calcanhar… e desce.
+
+54
+00:07:20,000 --> 00:07:20,863
+Esquerda.
+
+55
+00:07:20,913 --> 00:07:21,777
+Sobe… e desce.
+
+56
+00:07:21,827 --> 00:07:22,690
+Isso.
+
+57
+00:07:45,000 --> 00:07:46,950
+Descanse segurando.
+
+58
+00:08:05,000 --> 00:08:07,020
+Perna para o lado.
+
+59
+00:08:07,070 --> 00:08:09,090
+De lado para a cadeira, uma mão no encosto.
+
+60
+00:08:09,140 --> 00:08:11,160
+Leve a perna esticada para o lado, pouco, e volte.
+
+61
+00:08:11,210 --> 00:08:13,230
+O tronco não inclina.
+
+62
+00:08:20,000 --> 00:08:21,130
+Direita.
+
+63
+00:08:21,180 --> 00:08:22,310
+Abre… e volta.
+
+64
+00:08:45,000 --> 00:08:46,008
+Vire de lado.
+
+65
+00:08:46,058 --> 00:08:47,066
+Esquerda.
+
+66
+00:08:47,116 --> 00:08:48,123
+Abre… e volta.
+
+67
+00:09:10,000 --> 00:09:13,580
+Último: duas mãos no encosto, calcanhares no chão, levante a frente dos pés.
+
+68
+00:09:13,630 --> 00:09:17,210
+Sobe… e desce.
+
+69
+00:09:45,000 --> 00:09:45,950
+Os seis feitos.
+
+70
+00:09:46,000 --> 00:09:46,950
+Descanse.
+
+71
+00:10:05,000 --> 00:10:06,283
+Dois minutos de equilíbrio.
+
+72
+00:10:06,333 --> 00:10:07,617
+De lado para a cadeira, pé direito à frente, dez segundos.
+
+73
+00:10:07,667 --> 00:10:08,950
+Troque.
+
+74
+00:10:40,000 --> 00:10:41,070
+Duas mãos no encosto.
+
+75
+00:10:41,120 --> 00:10:42,190
+Pé direito no ar, dez segundos.
+
+76
+00:10:42,240 --> 00:10:43,310
+Agora o esquerdo.
+
+77
+00:11:15,000 --> 00:11:16,050
+Mais uma vez, um pé à frente.
+
+78
+00:11:16,100 --> 00:11:17,150
+Segure… troque.
+
+79
+00:11:17,200 --> 00:11:18,250
+Muito bem.
+
+80
+00:11:50,000 --> 00:11:51,290
+Encoste as costas.
+
+81
+00:11:51,340 --> 00:11:52,630
+Inspire pelo nariz… e solte pela boca devagar.
+
+82
+00:11:52,680 --> 00:11:53,970
+Mais uma vez.
+
+83
+00:12:15,000 --> 00:12:16,617
+Parabéns!
+
+84
+00:12:16,667 --> 00:12:18,283
+Força completa, com parte em pé.
+
+85
+00:12:18,333 --> 00:12:19,950
+Beba água.
+
+86
+00:12:20,000 --> 00:12:21,616
+Amanhã é equilíbrio com quatro exercícios, e entra um novo: andar para o lado segurando na bancada.
+
+87
+00:12:21,666 --> 00:12:23,283
+Marque esta aula como concluída.
+
+88
+00:12:23,333 --> 00:12:24,950
+Até amanhã!
